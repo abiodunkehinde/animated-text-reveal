@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Text Reveal</title>
+  <style>
+    body { background: #1e1e2e; color: #0ff; height: 100vh; margin: 0; display: flex; justify-content: center; align-items: center; font-size: 3em; }
+    .reveal { overflow: hidden; white-space: nowrap; }
+    .reveal span { display: inline-block; animation: reveal 2s forwards; }
+    @keyframes reveal { from { transform: translateY(100%); } to { transform: translateY(0); } }
+  </style>
+</head>
+<body>
+  <div class="reveal"><span>LATEEF</span></div>
+</body>
+</html>
